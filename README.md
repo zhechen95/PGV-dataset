@@ -36,3 +36,7 @@ included.
 The scripts retain native program outputs. Study-specific curation and final
 result integration are described in the manuscript and are not reimplemented
 unless explicitly indicated in a script.
+
+## License
+
+The custom analysis scripts are licensed under the [MIT License](LICENSE). This license does not apply to the PGVcom50 sequence dataset or to third-party software.
